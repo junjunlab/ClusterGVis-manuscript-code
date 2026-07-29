@@ -72,5 +72,6 @@ visCluster(object = st.data,
            # show_column_names = F,
            line.side = "left",
            cluster.order = c(1:9),
+           go.col = rep(jjAnno::useMyCol("stallion",n = 9),each = 5),
            add.bar = T)
 dev.off()
